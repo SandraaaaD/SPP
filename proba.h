@@ -1,0 +1,14 @@
+//
+// Created by sandr on 11/5/2023.
+//
+
+#ifndef STRUKTURNO_PROGRAMIRANJE_PROBA_H
+#define STRUKTURNO_PROGRAMIRANJE_PROBA_H
+
+
+class proba {
+
+};
+
+
+#endif //STRUKTURNO_PROGRAMIRANJE_PROBA_H
